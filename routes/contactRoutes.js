@@ -23,7 +23,7 @@ router.get("/", protect, async (req, res) => {
   }
 });
 
-// ✅ UPDATE contact status
+// UPDATE contact status
 router.put("/:id", protect, async (req, res) => {
   try {
     const contact = await Contact.findByIdAndUpdate(
